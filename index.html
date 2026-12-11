@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep Crocs. Add Kodiak. | EOS Investment Briefing</title>
+<style>
+:root{
+  --ink:#1b1f24; --muted:#5b6470; --line:#dfe3e8; --bg:#fbfaf7; --card:#ffffff;
+  --crox:#2f8f46; --kod:#5b3fa6; --spy:#8a8f98; --accent:#1f4e79; --good:#2f8f46; --bad:#b23b3b;
+  --draft:#fff6c7;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}
+header{background:#14263a;color:#fff;padding:48px 24px 36px}
+header .wrap,main,footer{max-width:1040px;margin:0 auto}
+header h1{font-size:44px;line-height:1.1;margin:0 0 10px}
+header p{margin:4px 0;color:#c9d4e0;font-family:Helvetica,Arial,sans-serif;font-size:15px}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);font:14px Helvetica,Arial,sans-serif}
+nav .wrap{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;gap:4px 14px;padding:10px 24px}
+nav a{color:var(--accent);text-decoration:none;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+main{padding:8px 24px 60px}
+section{padding:36px 0 8px;border-bottom:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 6px}
+h2 .n{color:var(--muted);font-weight:normal;margin-right:8px}
+h3{font:600 17px Helvetica,Arial,sans-serif;margin:22px 0 8px}
+.lede{color:var(--muted);margin:0 0 16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3,.grid4{grid-template-columns:1fr}header h1{font-size:32px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.card.crox{border-top:5px solid var(--crox)} .card.kod{border-top:5px solid var(--kod)}
+.tag{display:inline-block;font:700 12px Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:20px;color:#fff}
+.tag.keep{background:var(--crox)} .tag.buy{background:var(--kod)}
+.big{font:700 34px Helvetica,Arial,sans-serif;margin:6px 0 2px}
+.sub{font:14px Helvetica,Arial,sans-serif;color:var(--muted)}
+.stat{font:700 26px Helvetica,Arial,sans-serif}
+.kv{font:14px Helvetica,Arial,sans-serif;margin:10px 0 0;padding:0;list-style:none}
+.kv li{display:flex;justify-content:space-between;border-top:1px solid #f0f1f3;padding:6px 0;gap:12px}
+.kv li span:last-child{font-weight:600;text-align:right}
+table{border-collapse:collapse;width:100%;font:14px Helvetica,Arial,sans-serif;background:#fff}
+th,td{border-bottom:1px solid var(--line);padding:7px 9px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{background:#eef2f6;font-weight:600}
+tr.hl td{background:#f3effc;font-weight:700}
+.note{font:13px Helvetica,Arial,sans-serif;color:var(--muted);margin:8px 0}
+.draft{background:var(--draft);border:1px dashed #c9a800;border-radius:6px;padding:2px 8px;font:12px Helvetica,Arial,sans-serif;color:#6b5600}
+.pos{color:var(--good)} .neg{color:var(--bad)}
+.chart{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:8px}
+.legend{font:13px Helvetica,Arial,sans-serif;display:flex;gap:16px;margin:6px 0}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:6px}
+.video{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.dcf-in{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:760px){.dcf-in{grid-template-columns:1fr 1fr}}
+.dcf-in label{font:13px Helvetica,Arial,sans-serif;color:var(--muted);display:block}
+.dcf-in input{width:100%;font:600 16px Helvetica,Arial,sans-serif;padding:7px 8px;border:1px solid #b9c2cc;border-radius:6px;background:#fffef2;color:#0000c8}
+.btns button{font:600 14px Helvetica,Arial,sans-serif;padding:8px 14px;border:1px solid var(--kod);background:#fff;color:var(--kod);border-radius:20px;cursor:pointer;margin-right:6px}
+.btns button.on{background:var(--kod);color:#fff}
+.out{display:flex;gap:28px;flex-wrap:wrap;align-items:baseline;margin:16px 0}
+.heat td{text-align:center;font-weight:600}
+.shout{font:13px Helvetica,Arial,sans-serif;background:#eef7f0;border-left:4px solid var(--crox);padding:6px 10px;margin:8px 0}
+.missing{background:#fff3f3;border:1px dashed var(--bad);color:var(--bad);font:14px Helvetica,Arial,sans-serif;padding:14px;border-radius:8px}
+footer{padding:24px;font:13px Helvetica,Arial,sans-serif;color:var(--muted)}
+ul.tight li{margin:4px 0}
+input[type=range]{width:100%}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Keep Crocs. Add Kodiak.</h1>
+  <p>EOS investment briefing · Quantitative Finance &amp; AI · Leo Porcelli</p>
+  <p id="asof">Prices as of the latest close in data.js · the class bought CROX on Sep 1, 2026</p>
+</div></header>
+<nav><div class="wrap">
+  <a href="#verdict">1 Verdict</a><a href="#video">2 Video</a><a href="#prices">3 Prices</a><a href="#risk">4 Risk &amp; return</a>
+  <a href="#money">5 How Kodiak makes money</a><a href="#dcf">6 DCF</a><a href="#credit">7 Credit &amp; rates</a>
+  <a href="#portfolio">8 Portfolio</a><a href="#test">9 Model test</a><a href="#log">10 Sources &amp; build log</a>
+</div></nav>
+<main>
+
+<!-- 1 VERDICT -->
+<section id="verdict">
+  <h2><span class="n">1</span>The verdict</h2>
+  <p class="lede"><span class="draft">Draft. Leo: rewrite both verdicts in your own words before you submit.</span></p>
+  <div class="grid2">
+    <div class="card crox">
+      <span class="tag keep">Keep</span>
+      <h3 style="margin-top:10px">Crocs (CROX) · Consumer Discretionary</h3>
+      <div class="big">$177 <span class="sub">12-month target</span></div>
+      <div class="sub" id="croxUp">Upside from today's price: loading…</div>
+      <ul class="kv">
+        <li><span>Return since Sep 1 vs S&amp;P 500</span><span id="croxVs">–</span></li>
+        <li><span>How I got $177</span><span>2027 EPS $16.11 × 11</span></li>
+        <li><span>Sell trigger</span><span>Adj. gross margin &lt; 58% for 2 quarters</span></li>
+        <li><span>Next test</span><span>Q4 earnings, Feb 11, 2027</span></li>
+      </ul>
+      <p class="note">The rally came from the company, not the market: Crocs beat earnings, HEYDUDE returned to growth and guidance went up. At about 10× next year's earnings it is still cheaper than Nike or Birkenstock.</p>
+    </div>
+    <div class="card kod">
+      <span class="tag buy">Buy · 4% of portfolio</span>
+      <h3 style="margin-top:10px">Kodiak Sciences (KOD) · Health Care (biotech)</h3>
+      <div class="big">$129 <span class="sub">12-month target</span></div>
+      <div class="sub" id="kodUp">Upside from today's price: loading…</div>
+      <ul class="kv">
+        <li><span>How I got $129</span><span>DCF cases weighted 25/50/25</span></li>
+        <li><span>Bad / Likely / Great</span><span>$14.87 / $112.11 / $277.19</span></li>
+        <li><span>Sell trigger</span><span>PEAK fails its primary endpoint, or the Zenkuda BLA isn't filed by Mar 31, 2027</span></li>
+        <li><span>Correlation with our portfolio</span><span id="kodCorr">–</span></li>
+      </ul>
+      <p class="note">Kodiak has three late-stage eye drugs and has already passed Phase 3 in wet AMD and diabetic retinopathy. It moves on trial news, not the economy, so over this period it had almost no correlation with what we own and it lowers our beta. It is also far more volatile than anything we hold, which is why the position is small: one readout can move it ±45%.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 2 VIDEO -->
+<section id="video">
+  <h2><span class="n">2</span>Video: what Kodiak's drugs treat</h2>
+  <p class="lede">Age-related macular degeneration (AMD) is the leading cause of vision loss in older Americans. Kodiak's lead drug, Zenkuda, treats the "wet" form, where leaky blood vessels damage the center of the retina. Today patients get an injection in the eye every 1–2 months; Zenkuda's selling point is one shot every 6 months for most patients.</p>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-ylL2YKYzuY?rel=0" title="Age-related macular degeneration (National Eye Institute)" allowfullscreen loading="lazy"></iframe></div>
+  <p class="note">Video: National Eye Institute (NIH), "Age-Related Macular Degeneration." <a href="https://www.youtube.com/watch?v=-ylL2YKYzuY" target="_blank" rel="noopener">Watch on YouTube</a></p>
+</section>
+
+<!-- 3 PRICES -->
+<section id="prices">
+  <h2><span class="n">3</span>Prices: Crocs and Kodiak vs. the S&amp;P 500</h2>
+  <p class="lede">Percent change since the class bought on Sep 1, 2026. The dashed line marks the purchase date.</p>
+  <div class="legend"><span><i style="background:var(--crox)"></i>CROX</span><span><i style="background:var(--kod)"></i>KOD</span><span><i style="background:var(--spy)"></i>SPY (S&amp;P 500)</span></div>
+  <div id="priceChart"></div>
+  <p class="note" id="priceSrc">Data: Google Finance daily closes.</p>
+</section>
+
+<!-- 4 RISK -->
+<section id="risk">
+  <h2><span class="n">4</span>Risk and return</h2>
+  <p class="lede">Measured from daily returns since Sep 1, 2026. Volatility and Sharpe are annualized (×√252 and ×252). Beta and correlation are against SPY.</p>
+  <div id="riskTable"></div>
+  <h3>Correlation table</h3>
+  <p class="note">How each stock moved with each holding, day by day. 1 = moves exactly together, 0 = no relationship. Darker cells move together more.</p>
+  <div class="shout">Correlation heatmap inspired by <b>[classmate's name]</b>'s briefing. <span class="draft">Leo: fill in whose site this came from.</span></div>
+  <div id="corrTable" style="overflow-x:auto"></div>
+</section>
+
+<!-- 5 MONEY -->
+<section id="money">
+  <h2><span class="n">5</span>How Kodiak makes money (and when it will)</h2>
+  <p class="lede">Kodiak has no product on the market yet, so revenue has been $0 for three years. What investors are buying is the right to future drug sales. The three charts show what the company spends, how much cash it burns, and why it keeps raising money.</p>
+  <div class="grid3">
+    <div><h3>Revenue ($M)</h3><div id="barRev"></div></div>
+    <div><h3>Operating expenses ($M)</h3><div id="barOpex"></div></div>
+    <div><h3>Free cash flow ($M)</h3><div id="barFcf"></div></div>
+  </div>
+  <p class="note">Profit margin can't be calculated with zero revenue, so the middle chart shows spending instead. 2026 is the first nine months. Free cash flow = operating cash flow − capital spending.</p>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card">
+      <h3 style="margin-top:0">Where sales will come from</h3>
+      <ul class="tight">
+        <li><b>Zenkuda (tarcocimab)</b>: wet AMD and diabetic retinopathy. Passed Phase 3 (GLOW2, DAYBREAK). FDA filing planned by end of 2026.</li>
+        <li><b>KSI-101</b>: macular edema from inflammation, which has no approved injected biologic. PEAK results due this month; filing planned Q2 2027 if positive.</li>
+        <li><b>Tabirafusp-ted (KSI-501)</b>: passed Phase 3 in wet AMD; now in a Phase 3 for diabetic macular edema.</li>
+      </ul>
+      <p class="note">Costs are mostly fixed (labs, trials, a sales force after launch). Once revenue arrives, each extra injection sold costs little to make, so a 10% jump in sales would raise profit by much more than 10%.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">The sector: what moves biotech now</h3>
+      <ul class="tight">
+        <li><b>Interest rates.</b> Biotech profits sit far in the future, so higher rates shrink what they're worth today. The Fed hiked to 4.00–4.25% on Dec 9, and its forecasts show two more hikes in 2027. Biotech usually lags when rates rise and leads when they fall.</li>
+        <li><b>FDA decisions and trial readouts.</b> For a company like Kodiak, these matter far more than the economy.</li>
+        <li><b>Drug pricing rules and big-pharma buyouts.</b> Pricing pressure lowers future sales; large drugmakers buying smaller ones lifts the group.</li>
+      </ul>
+    </div>
+  </div>
+  <h3>Returns, funding and credit</h3>
+  <ul class="kv">
+    <li><span>Return on invested capital (ROIC)</span><span>Negative: no profit yet, so it doesn't yet earn more than its cost of money</span></li>
+    <li><span>How it pays for growth</span><span>Selling new shares: $173M in Dec 2025 at $23, $69M more through an at-the-market program after Sep 30, 2026</span></li>
+    <li><span>Cash on Sep 30, 2026</span><span>$88.7M, which management says lasts "into 2027"</span></li>
+  </ul>
+</section>
+
+<!-- 6 DCF -->
+<section id="dcf">
+  <h2><span class="n">6</span>Interactive DCF</h2>
+  <p class="lede">A risk-adjusted discounted cash flow. Pick a case or type your own numbers and the value updates. Cash flows from 2028 on are multiplied by the probability the drugs succeed; 2027 is a certain cash burn. This page uses the same formulas as the Excel model, so the numbers match to the cent.</p>
+  <div class="btns" id="caseBtns"><button data-c="Bad">Bad</button><button data-c="Likely" class="on">Likely</button><button data-c="Great">Great</button></div>
+  <div class="dcf-in" style="margin-top:14px">
+    <div><label>Year-1 revenue, 2028 ($M)</label><input id="i_rev1" type="number" step="10"></div>
+    <div><label>Growth, years 2–5 (%)</label><input id="i_g1" type="number" step="1"></div>
+    <div><label>Growth, years 6–10 (%)</label><input id="i_g2" type="number" step="1"></div>
+    <div><label>Operating margin by year 5 (%)</label><input id="i_m" type="number" step="1"></div>
+    <div><label>Probability of success (%)</label><input id="i_pos" type="number" step="1"></div>
+    <div><label>Discount rate / WACC (%)</label><input id="i_w" type="number" step="0.5"></div>
+    <div><label>Long-term growth (%)</label><input id="i_g" type="number" step="0.5"></div>
+    <div><label>Share price today ($)</label><input id="i_px" type="number" step="0.01"></div>
+  </div>
+  <div class="out">
+    <div><div class="sub">Value per share</div><div class="stat" id="o_ps">–</div></div>
+    <div><div class="sub">vs. today's price</div><div class="stat" id="o_up">–</div></div>
+    <div><div class="sub">Enterprise value</div><div class="stat" id="o_ev">–</div></div>
+    <div><div class="sub">Share of value from after 2037</div><div class="stat" id="o_tv">–</div></div>
+  </div>
+  <div id="dcfTable" style="overflow-x:auto"></div>
+  <p class="note">Fixed inputs: launch-year margin −60%, 2027 cash burn −$280M, 21% tax on positive profit, reinvestment 10% of each year's revenue increase, net cash $157.7M (Sep 30 cash $88.7M + $69M ATM raise), 65.36M shares.</p>
+  <h3>Sensitivity: value per share if the discount rate or long-term growth is a little off</h3>
+  <p class="note">Uses the cash flows of whatever case is showing above. The highlighted cell matches your current setting when it's on the grid.</p>
+  <div id="sensTable"></div>
+  <h3>Competitor comparison</h3>
+  <table>
+    <thead><tr><th>Company</th><th>Stage</th><th>P/E</th><th>EV/EBITDA</th><th>Enterprise value</th></tr></thead>
+    <tbody>
+      <tr class="hl"><td>Kodiak (KOD)</td><td>3 drugs in/after Phase 3, no sales</td><td>n/m (loss)</td><td>n/m</td><td>≈ $7.6B</td></tr>
+      <tr><td>Regeneron (REGN)</td><td>Sells Eylea, the drug Zenkuda competes with</td><td>16.4×</td><td>10.6×</td><td>≈ $90B</td></tr>
+      <tr><td>Ocular Therapeutix (OCUL)</td><td>Wet AMD drug in Phase 3</td><td>n/m (loss)</td><td>n/m</td><td>≈ $1.3B</td></tr>
+      <tr><td>EyePoint (EYPT)</td><td>Wet AMD drug failed Phase 3</td><td>n/m (loss)</td><td>n/m</td><td>≈ $0 (market cap $33M)</td></tr>
+    </tbody>
+  </table>
+  <p class="note">P/E and EV/EBITDA only work for companies with profits, so for Kodiak the useful comparison is the range of outcomes. If its drugs sell like Regeneron's, a 16× P/E on our Likely-case 2032 earnings ($12.62 a share) gives about $207 in 2032, or about $117 today at a 10% discount rate, before adjusting for trial risk. EyePoint shows the other side: a failed wet AMD trial took it close to zero. REGN multiples are 2026 estimates from MarketScreener (Dec 2, 2026); OCUL EV from StockAnalysis; EYPT market cap from Simply Wall St.</p>
+</section>
+
+<!-- 7 CREDIT -->
+<section id="credit">
+  <h2><span class="n">7</span>Credit and interest rates</h2>
+  <div class="grid4">
+    <div class="card"><div class="sub">Credit rating</div><div class="stat">None</div><div class="note">Kodiak has no bonds or loans to rate.</div></div>
+    <div class="card"><div class="sub">Debt</div><div class="stat">$0</div><div class="note">It funds itself by selling shares, not borrowing.</div></div>
+    <div class="card"><div class="sub">Interest coverage</div><div class="stat">n/a</div><div class="note">No interest to pay. It earned $3.8M of interest on its cash in the first 9 months of 2026.</div></div>
+    <div class="card"><div class="sub">If rates rise 1%</div><div class="stat neg" id="rateHit">–</div><div class="note" id="rateNote">Likely case, discount rate +1 point.</div></div>
+  </div>
+  <p class="note" style="margin-top:12px">Higher rates don't threaten Kodiak's ability to pay its bills, because it owes nothing. They hurt in two other ways. First, a higher discount rate shrinks the value of profits that are 5–10 years away. Second, raising money by selling stock gets more expensive when investors can earn more in Treasury bills. The 3-month T-bill yields about 4.3%.</p>
+</section>
+
+<!-- 8 PORTFOLIO -->
+<section id="portfolio">
+  <h2><span class="n">8</span>Portfolio impact</h2>
+  <p class="lede">Our class book holds 16 stocks with equal weights. I tested three possible additions (Kodiak, Robinhood and ServiceNow). The table shows what each does to our volatility and beta. Move the slider to change how much goes into the new stock.</p>
+  <label class="sub">Weight in the new stock: <b id="wLab">4%</b></label>
+  <input type="range" id="wSlider" min="1" max="15" value="4">
+  <div id="portTable" style="margin-top:10px"></div>
+  <p class="note" id="portNote"></p>
+  <h3>Sector mix before and after (at the weight above)</h3>
+  <div id="sectorChart"></div>
+  <p class="note">Health care is already 4 of our 16 stocks (JNJ, GILD, NBIX, LLY). Kodiak's correlation with the four we own is low (0.04 to 0.13 in the section 4 table), but it is still a fifth health care name.</p>
+</section>
+
+<!-- 9 TEST -->
+<section id="test">
+  <h2><span class="n">9</span>Model test</h2>
+  <table>
+    <thead><tr><th>Check</th><th>My number</th><th>Outside number</th><th>Why they differ</th></tr></thead>
+    <tbody id="testBody"></tbody>
+  </table>
+  <p class="note">My beta uses about 3 months of daily returns. Yahoo's beta uses 5 years of monthly returns. For Kodiak, those 5 years include a crash from about $80 to $2 and a 500%+ rebound, so the two windows measure very different things.</p>
+</section>
+
+<!-- 10 LOG -->
+<section id="log">
+  <h2><span class="n">10</span>Sources and build log</h2>
+  <h3>Data sources</h3>
+  <ul class="tight" id="srcList">
+    <li>Stock prices: Google Finance daily closing prices, pulled with the GOOGLEFINANCE function in Google Sheets (not adjusted for dividends), <span id="pulled">pull date in data.js</span>. Spot-checked against Yahoo Finance: <span class="draft">Leo: compare two or three closes on Yahoo and say so here.</span></li>
+    <li>Kodiak financials: Form ARS FY2023 (SEC EDGAR); Q4/FY2025 earnings release (ir.kodiak.com, Mar 31, 2026); Q3 2026 earnings release (Nov 12, 2026). Cash flow history from SEC XBRL data via statisticsoftheworld.com.</li>
+    <li>Kodiak shares and market cap: MarketBeat, reported Dec 6, 2026 ($7.78B at $119.03). Price $116.82: Dec 10, 2026 close (stockinvest.us).</li>
+    <li>Kodiak catalysts: Q3 2026 release (PEAK readout December 2026; Zenkuda BLA Q4 2026); options-implied move ±45% from BowTiedBiotech (Dec 8, 2026).</li>
+    <li>Analyst targets: H.C. Wainwright $130 (Dec 4), JPMorgan $128 (Nov 19), consensus about $118–130 (MarketBeat, StockAnalysis).</li>
+    <li>Competitors: MarketScreener (REGN, Dec 2, 2026), StockAnalysis (OCUL), Simply Wall St (EYPT).</li>
+    <li>Interest rates: Federal Reserve decision Dec 9, 2026 (4.00–4.25%); 3-month Treasury yield 4.34% on Dec 3, 2026 (U.S. Treasury). Leo: check the FRED DTB3 value for the same date.</li>
+    <li>Crocs: 12-month target and trigger from my Part 1 Keep-or-Sell review (Nov 30, 2026); EPS estimate $16.11 for 2027.</li>
+    <li>Video: National Eye Institute, YouTube.</li>
+  </ul>
+  <h3>Key prompts</h3>
+  <ul class="tight">
+    <li>"Pull daily prices for CROX, KOD, SPY and our 16 holdings since Sep 1 and compute return, volatility, beta, Sharpe and max drawdown."</li>
+    <li>"Kodiak has no revenue. Build a DCF in Excel with bad, likely and great cases that weights future cash flows by the chance the drugs succeed."</li>
+    <li>"Build a one-page website with these 10 parts, and make the website DCF use the same formulas as my spreadsheet."</li>
+    <li><span class="draft">Leo: add your own prompts here.</span></li>
+  </ul>
+  <h3>AI mistakes I caught</h3>
+  <ul class="tight">
+    <li>A price-history website the AI read returned a saved copy from February 2026 instead of December prices. I caught it by checking the dates and pulled the prices with GOOGLEFINANCE in Google Sheets instead, then checked the column totals matched.</li>
+    <li>The first draft said Kodiak would lower our portfolio's volatility. The real numbers showed it lowers beta but raises volatility, because of one +178% day. I changed the page to say that.</li>
+    <li>The first draft discounted Kodiak at 10% without saying that CAPM with a 1.9 beta gives about 14%. I added the sensitivity table so the effect is visible ($65–71 per share at 13%).</li>
+        <li><span class="draft">Leo: add mistakes you caught while checking the numbers.</span></li>
+  </ul>
+  <h3>What I learned</h3>
+  <p><span class="draft">Leo: two or three sentences in your own words.</span></p>
+</section>
+</main>
+<footer>For a class project, not investment advice. Built with Claude as a coding partner.</footer>
+
+<script src="data.js"></script>
+<script>
+// ---------- settings ----------
+const START = "2026-09-01";            // class purchase date
+const RF = 0.0434;                     // risk-free rate (3-month T-bill)
+const HOLD = ["CROX","ORCL","SOFI","CEG","NVDA","ELF","JNJ","WMT","GILD","NBIX","LLY","TTWO","CVX","AAPL","PLTR","AVGO"];
+const CANDS = ["KOD","HOOD","NOW"];
+const SECTOR = {CROX:"Cons. Discretionary",ORCL:"Technology",SOFI:"Financials",CEG:"Utilities",NVDA:"Technology",ELF:"Cons. Staples",
+  JNJ:"Health Care",WMT:"Cons. Staples",GILD:"Health Care",NBIX:"Health Care",LLY:"Health Care",TTWO:"Communication",CVX:"Energy",
+  AAPL:"Technology",PLTR:"Technology",AVGO:"Technology",KOD:"Health Care",HOOD:"Financials",NOW:"Technology"};
+const YAHOO_BETA = {CROX:null, KOD:null};  // Leo: type in the beta from Yahoo Finance's Statistics page
+const SHEET = {Bad:14.87, Likely:112.11, Great:277.19};   // values from Kodiak_DCF_Model.xlsx
+
+const $ = id => document.getElementById(id);
+const pct = (x,d=1) => (x>=0?"+":"")+(100*x).toFixed(d)+"%";
+const money = x => "$"+x.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+
+// ---------- stats helpers ----------
+const mean = a => a.reduce((s,x)=>s+x,0)/a.length;
+const cov = (a,b) => { const ma=mean(a), mb=mean(b); let s=0; for(let i=0;i<a.length;i++) s+=(a[i]-ma)*(b[i]-mb); return s/(a.length-1); };
+const sd = a => Math.sqrt(cov(a,a));
+const corr = (a,b) => cov(a,b)/(sd(a)*sd(b));
+const rets = p => p.slice(1).map((x,i)=>x/p[i]-1);
+function maxDD(p){ let peak=p[0], m=0; for(const x of p){ peak=Math.max(peak,x); m=Math.min(m,x/peak-1);} return m; }
+
+// ---------- DCF (mirrors Kodiak_DCF_Model.xlsx) ----------
+const FIX = {m1:-0.60, burn:-280, tax:0.21, reinv:0.10, netcash:157.678, shares:65.36};
+const CASES = {
+  Bad:   {rev1:150,g1:0.50,g2:0.08,m:0.40,pos:0.60,w:0.11, g:0.02},
+  Likely:{rev1:250,g1:0.70,g2:0.12,m:0.50,pos:0.75,w:0.10, g:0.03},
+  Great: {rev1:350,g1:0.75,g2:0.15,m:0.55,pos:0.85,w:0.095,g:0.03}};
+function projection(c){
+  const rows=[{yr:2027,t:1,rev:0,mg:null,fcf:FIX.burn,pw:1}]; let prev=0, r=0;
+  for(let y=1;y<=10;y++){
+    r = y===1 ? c.rev1 : r*(1+(y<=5?c.g1:c.g2));
+    const mg = y<=5 ? FIX.m1+(c.m-FIX.m1)*(y-1)/4 : c.m;
+    const ebit=r*mg, tax=Math.max(0,ebit)*FIX.tax, fcf=ebit-tax-FIX.reinv*(r-prev); prev=r;
+    rows.push({yr:2027+y,t:y+1,rev:r,mg,fcf,pw:c.pos});
+  }
+  rows.forEach(x=>x.ra=x.fcf*x.pw);
+  return rows;
+}
+function value(rows,w,g){
+  let pv=0; rows.forEach(x=>{x.df=1/Math.pow(1+w,x.t); x.pv=x.ra*x.df; pv+=x.pv;});
+  const last=rows[rows.length-1], tv=last.ra*(1+g)/(w-g), pvtv=tv*last.df, ev=pv+pvtv;
+  return {pv,tv,pvtv,ev,ps:(ev+FIX.netcash)/FIX.shares};
+}
+const dcf = c => value(projection(c),c.w,c.g);
+
+// ---------- SVG helpers ----------
+function lineChart(el, dates, series, opts={}){
+  const W=980,H=360,L=56,R=16,T=16,B=36; const n=dates.length;
+  const all=series.flatMap(s=>s.v); let lo=Math.min(...all), hi=Math.max(...all); const pad=(hi-lo)*0.08; lo-=pad; hi+=pad;
+  const x=i=>L+(W-L-R)*i/(n-1), y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+  let s=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${opts.label||'chart'}">`;
+  const step=(hi-lo)>2?0.5:(hi-lo)>0.8?0.2:0.1;
+  for(let v=Math.ceil(lo/step)*step; v<=hi; v+=step){ s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#eef0f2"/><text x="${L-6}" y="${y(v)+4}" font-size="11" text-anchor="end" fill="#5b6470" font-family="Helvetica">${Math.round(v*100)}%</text>`; }
+  s+=`<line x1="${L}" x2="${W-R}" y1="${y(0)}" y2="${y(0)}" stroke="#9aa3ad"/>`;
+  if(opts.mark!=null) s+=`<line x1="${x(opts.mark)}" x2="${x(opts.mark)}" y1="${T}" y2="${H-B}" stroke="#333" stroke-dasharray="5 4"/><text x="${x(opts.mark)+5}" y="${T+12}" font-size="11" font-family="Helvetica">Class buys</text>`;
+  for(let i=0;i<n;i+=Math.ceil(n/8)) s+=`<text x="${x(i)}" y="${H-12}" font-size="11" text-anchor="middle" fill="#5b6470" font-family="Helvetica">${dates[i].slice(5)}</text>`;
+  for(const se of series){ s+=`<polyline fill="none" stroke="${se.c}" stroke-width="2.2" points="${se.v.map((v,i)=>x(i)+","+y(v)).join(" ")}"/>`;
+    const lv=se.v[n-1]; s+=`<text x="${W-R-2}" y="${y(lv)-6}" font-size="12" text-anchor="end" font-weight="bold" fill="${se.c}" font-family="Helvetica">${se.name} ${pct(lv)}</text>`; }
+  el.innerHTML=s+"</svg>";
+}
+function barChart(el, labels, vals, color){
+  const W=320,H=220,L=44,T=14,B=30; const lo=Math.min(0,...vals)*1.15, hi=Math.max(0,...vals)||1;
+  const span=(hi-lo)||1, y=v=>T+(H-T-B)*(1-(v-lo)/span), bw=(W-L-10)/labels.length;
+  let s=`<svg class="chart" viewBox="0 0 ${W} ${H}">`;
+  s+=`<line x1="${L}" x2="${W-6}" y1="${y(0)}" y2="${y(0)}" stroke="#9aa3ad"/>`;
+  labels.forEach((lb,i)=>{ const v=vals[i], x0=L+i*bw+bw*0.18, w=bw*0.64, y0=Math.min(y(0),y(v)), h=Math.abs(y(v)-y(0))||1;
+    s+=`<rect x="${x0}" y="${y0}" width="${w}" height="${h}" fill="${v<0?'#b23b3b':color}" rx="2"/>`;
+    s+=`<text x="${x0+w/2}" y="${v<0?y0+h+13:y0-4}" font-size="11" text-anchor="middle" font-family="Helvetica">${v===0?'$0':(v<0?'−':'')+'$'+Math.abs(v).toFixed(0)}</text>`;
+    s+=`<text x="${x0+w/2}" y="${H-10}" font-size="11" text-anchor="middle" fill="#5b6470" font-family="Helvetica">${lb}</text>`; });
+  el.innerHTML=s+"</svg>";
+}
+
+// ---------- section 5 charts (from Kodiak_DCF_Model.xlsx, Financials tab) ----------
+barChart($("barRev"),["2023","2024","2025","9M26"],[0,0,0,0],"#5b3fa6");
+barChart($("barOpex"),["2023","2024","2025","9M26"],[277.3,186.8,234.4,193.7],"#5b3fa6");
+barChart($("barFcf"),["2023","2024","2025"],[-195.4,-117.4,-136.5],"#5b3fa6");
+
+// ---------- DCF UI ----------
+let cur="Likely";
+const ids=["rev1","g1","g2","m","pos","w","g"];
+function loadCase(c){ const k=CASES[c]; $("i_rev1").value=k.rev1; ["g1","g2","m","pos","w","g"].forEach(f=>$("i_"+f).value=+(k[f]*100).toFixed(2)); runDCF(); }
+function readInputs(){ return {rev1:+$("i_rev1").value, g1:$("i_g1").value/100, g2:$("i_g2").value/100, m:$("i_m").value/100, pos:$("i_pos").value/100, w:$("i_w").value/100, g:$("i_g").value/100}; }
+function runDCF(){
+  const c=readInputs(), px=+$("i_px").value, rows=projection(c), v=value(rows,c.w,c.g);
+  if(!(c.w>c.g)){ $("o_ps").textContent="WACC must exceed growth"; return; }
+  $("o_ps").textContent=money(v.ps); $("o_up").textContent=pct(v.ps/px-1); $("o_up").className="stat "+(v.ps>=px?"pos":"neg");
+  $("o_ev").textContent="$"+(v.ev/1000).toFixed(2)+"B"; $("o_tv").textContent=(100*v.pvtv/v.ev).toFixed(0)+"%";
+  let t="<table><thead><tr><th>$M</th>"+rows.map(r=>"<th>"+r.yr+"</th>").join("")+"</tr></thead><tbody>";
+  const line=(lab,f)=>"<tr><td>"+lab+"</td>"+rows.map(r=>"<td>"+f(r)+"</td>").join("")+"</tr>";
+  const n0=x=>x===0?"–":(x<0?"("+Math.abs(x).toFixed(0)+")":x.toFixed(0));
+  t+=line("Revenue",r=>n0(r.rev))+line("Operating margin",r=>r.mg==null?"–":(100*r.mg).toFixed(0)+"%")+line("Free cash flow",r=>n0(r.fcf))
+    +line("× probability",r=>(100*r.pw).toFixed(0)+"%")+line("Present value",r=>n0(r.pv))+"</tbody></table>";
+  $("dcfTable").innerHTML=t;
+  // sensitivity
+  const W=[0.09,0.10,0.11,0.12,0.13], G=[0.02,0.025,0.03,0.035,0.04];
+  let s="<table><thead><tr><th>WACC \\ growth</th>"+G.map(g=>"<th>"+(g*100).toFixed(1)+"%</th>").join("")+"</tr></thead><tbody>";
+  W.forEach(w=>{ s+="<tr><td><b>"+(w*100).toFixed(1)+"%</b></td>"+G.map(g=>{ const on=Math.abs(w-c.w)<1e-9&&Math.abs(g-c.g)<1e-9;
+     return `<td style="${on?'background:#5b3fa6;color:#fff;font-weight:700':''}">${money(value(projection(c),w,g).ps)}</td>`; }).join("")+"</tr>"; });
+  $("sensTable").innerHTML=s+"</tbody></table>";
+  // section 7 rate shock on the Likely case
+  const L=CASES.Likely, base=dcf(L).ps, up=value(projection(L),L.w+0.01,L.g).ps;
+  $("rateHit").textContent=pct(up/base-1); $("rateNote").textContent=`Likely case: ${money(base)} → ${money(up)} when the discount rate goes from ${(L.w*100).toFixed(0)}% to ${(L.w*100+1).toFixed(0)}%.`;
+}
+document.querySelectorAll("#caseBtns button").forEach(b=>b.onclick=()=>{ document.querySelectorAll("#caseBtns button").forEach(x=>x.classList.remove("on")); b.classList.add("on"); cur=b.dataset.c; loadCase(cur); });
+document.querySelectorAll(".dcf-in input").forEach(i=>i.oninput=runDCF);
+$("i_px").value=116.82; loadCase("Likely");
+
+// ---------- model test table ----------
+function renderTest(myBeta){
+  const rows=[];
+  ["CROX","KOD"].forEach(t=>{ const yb=YAHOO_BETA[t];
+    rows.push(`<tr><td>${t} beta</td><td>${myBeta&&myBeta[t]!=null?myBeta[t].toFixed(2):"–"}</td><td>${yb==null?'<span class="draft">type in Yahoo beta</span>':yb.toFixed(2)+" (Yahoo, 5Y monthly)"}</td><td>Different window and frequency (see note).</td></tr>`); });
+  ["Bad","Likely","Great"].forEach(k=>{ const site=dcf(CASES[k]).ps;
+    rows.push(`<tr><td>DCF ${k} case</td><td>${money(site)} (this page)</td><td>${money(SHEET[k])} (spreadsheet)</td><td>${Math.abs(Math.round(site*100)/100-SHEET[k])<0.005?"Match to the cent ✓":"Mismatch: check inputs"}</td></tr>`); });
+  $("testBody").innerHTML=rows.join("");
+}
+
+// ---------- price-based sections ----------
+function noData(){
+  ["priceChart","riskTable","corrTable","portTable","sectorChart"].forEach(id=>$(id).innerHTML='<div class="missing">Price data not loaded. Put data.js (from fetch_data.py) next to index.html.</div>');
+  renderTest(null);
+}
+function run(){
+  const D=window.PRICES; if(!D){ noData(); return; }
+  const s0=D.dates.findIndex(d=>d>=START), dates=D.dates, px=D.px, last=dates[dates.length-1];
+  $("asof").textContent=`Prices as of the ${last} close · the class bought CROX on ${dates[s0]}`;
+  $("priceSrc").textContent=`Data: ${D.source}, ${dates[0]} to ${last}, pulled ${D.pulled}.`; $("pulled").textContent="pulled "+D.pulled+", "+dates[s0]+" to "+last;
+  // chart: % change vs purchase date
+  const rel=t=>px[t].map(v=>v/px[t][s0]-1);
+  lineChart($("priceChart"),dates,[{name:"CROX",c:"#2f8f46",v:rel("CROX")},{name:"KOD",c:"#5b3fa6",v:rel("KOD")},{name:"SPY",c:"#8a8f98",v:rel("SPY")}],{mark:s0,label:"Percent change since purchase"});
+  // window since purchase
+  const P=t=>px[t].slice(s0), R={}; Object.keys(px).forEach(t=>R[t]=rets(P(t)));
+  const st=t=>{ const r=R[t], p=P(t), tot=p[p.length-1]/p[0]-1, vol=sd(r)*Math.sqrt(252), ann=mean(r)*252;
+    return {tot,vol,beta:cov(r,R.SPY)/cov(R.SPY,R.SPY),sharpe:(ann-RF)/vol,mdd:maxDD(p),corr:corr(r,R.SPY)}; };
+  const S={CROX:st("CROX"),KOD:st("KOD"),SPY:st("SPY")};
+  let t="<table><thead><tr><th>Since "+dates[s0]+"</th><th>Return</th><th>Volatility</th><th>Beta</th><th>Sharpe</th><th>Max drawdown</th><th>Corr. with SPY</th></tr></thead><tbody>";
+  [["CROX","Crocs (CROX)"],["KOD","Kodiak (KOD)"],["SPY","S&P 500 (SPY)"]].forEach(([k,n])=>{ const x=S[k];
+    t+=`<tr><td>${n}</td><td class="${x.tot>=0?'pos':'neg'}">${pct(x.tot)}</td><td>${(100*x.vol).toFixed(1)}%</td><td>${x.beta.toFixed(2)}</td><td>${x.sharpe.toFixed(2)}</td><td class="neg">${pct(x.mdd)}</td><td>${x.corr.toFixed(2)}</td></tr>`; });
+  $("riskTable").innerHTML=t+`</tbody></table><p class="note">Sharpe = (average daily return × 252 − ${ (RF*100).toFixed(2)}% T-bill) ÷ annualized volatility. Max drawdown = worst fall from a previous high since the purchase date.</p>`;
+  $("croxVs").textContent=`${pct(S.CROX.tot)} vs ${pct(S.SPY.tot)}`;
+  const lastPx=t=>px[t][px[t].length-1];
+  $("croxUp").textContent=`Upside from ${money(lastPx("CROX"))}: ${pct(177/lastPx("CROX")-1)}`;
+  $("kodUp").textContent=`Upside from ${money(lastPx("KOD"))}: ${pct(129/lastPx("KOD")-1)}`;
+  $("i_px").value=lastPx("KOD").toFixed(2); runDCF();
+  // portfolio (equal weight, daily rebalanced) returns
+  const port=(ws)=>R.SPY.map((_,i)=>Object.entries(ws).reduce((s,[k,w])=>s+w*R[k][i],0));
+  const eq={}; HOLD.forEach(h=>eq[h]=1/HOLD.length); const base=port(eq);
+  // correlation heatmap
+  const cols=[...HOLD,"Portfolio"]; const cell=v=>{ const a=Math.max(0,Math.min(1,v)); return `background:rgba(91,63,166,${(a*0.85).toFixed(2)});color:${a>0.5?'#fff':'#1b1f24'}`; };
+  let h="<table class='heat'><thead><tr><th></th>"+cols.map(c=>"<th>"+c+"</th>").join("")+"</tr></thead><tbody>";
+  ["CROX",...CANDS].forEach(k=>{ h+="<tr><td><b>"+k+"</b></td>"+cols.map(c=>{ const v=c==="Portfolio"?corr(R[k],base):(c===k?1:corr(R[k],R[c])); return `<td style="${cell(v)}">${v.toFixed(2)}</td>`; }).join("")+"</tr>"; });
+  $("corrTable").innerHTML=h+"</tbody></table>";
+  $("kodCorr").textContent=corr(R.KOD,base).toFixed(2);
+  // portfolio impact table
+  function impact(wNew){
+    const out=[]; const b={vol:sd(base)*Math.sqrt(252),beta:cov(base,R.SPY)/cov(R.SPY,R.SPY)};
+    out.push(`<tr><td>Before (16 stocks)</td><td>${(100*b.vol).toFixed(1)}%</td><td>${b.beta.toFixed(2)}</td><td>–</td></tr>`);
+    CANDS.forEach(k=>{ const ws={}; HOLD.forEach(h=>ws[h]=(1-wNew)/HOLD.length); ws[k]=wNew; const p=port(ws);
+      const v=sd(p)*Math.sqrt(252), be=cov(p,R.SPY)/cov(R.SPY,R.SPY);
+      out.push(`<tr class="${k==='KOD'?'hl':''}"><td>+ ${k}</td><td>${(100*v).toFixed(1)}% <span class="${v<b.vol?'pos':'neg'}">(${v<b.vol?'':'+'}${(100*(v-b.vol)).toFixed(2)})</span></td><td>${be.toFixed(2)}</td><td>${corr(R[k],base).toFixed(2)}</td></tr>`); });
+    // Kodiak again, leaving out its single biggest day (the trial-result jump)
+    const jx=R.KOD.indexOf(Math.max(...R.KOD)), drop=a=>a.filter((_,i)=>i!==jx);
+    const b2=drop(base), k2=drop(R.KOD), s2=drop(R.SPY), p2=b2.map((x,i)=>(1-wNew)*x+wNew*k2[i]);
+    const vb2=sd(b2)*Math.sqrt(252), vp2=sd(p2)*Math.sqrt(252);
+    out.push(`<tr><td>+ KOD, leaving out ${dates[s0+jx+1]} (+${(100*R.KOD[jx]).toFixed(0)}% trial-result day)</td><td>${(100*vp2).toFixed(1)}% <span class="${vp2<vb2?'pos':'neg'}">(${vp2<vb2?'':'+'}${(100*(vp2-vb2)).toFixed(2)} vs ${(100*vb2).toFixed(1)}%)</span></td><td>${(cov(p2,s2)/cov(s2,s2)).toFixed(2)}</td><td>${corr(k2,b2).toFixed(2)}</td></tr>`);
+    $("portNote").textContent=`Kodiak's correlation with our portfolio is ${corr(R.KOD,base).toFixed(2)}, so it lowers our beta. But the stock itself is so volatile (one day was +${(100*R.KOD[jx]).toFixed(0)}%) that at this weight it changes portfolio volatility from ${(100*b.vol).toFixed(1)}% to the number in the + KOD row. The last row shows the same test without that one day: on ordinary days Kodiak moves with our portfolio more than the full-period number suggests, so the honest claim is lower beta, not lower volatility.`;
+    $("portTable").innerHTML="<table><thead><tr><th>Portfolio</th><th>Volatility</th><th>Beta</th><th>New stock's correlation with portfolio</th></tr></thead><tbody>"+out.join("")+"</tbody></table>";
+    // sector mix
+    const mix=(withK)=>{ const m={}; HOLD.forEach(h=>m[SECTOR[h]]=(m[SECTOR[h]]||0)+(withK?(1-wNew):1)/HOLD.length); if(withK) m[SECTOR.KOD]+=wNew; return m; };
+    const a=mix(false), c2=mix(true), secs=Object.keys(c2).sort((x,y)=>c2[y]-c2[x]);
+    let sv=`<svg class="chart" viewBox="0 0 980 ${30+secs.length*30}">`;
+    secs.forEach((s,i)=>{ const y=20+i*30, wA=(a[s]||0)*1400, wB=c2[s]*1400;
+      sv+=`<text x="170" y="${y+12}" font-size="12" text-anchor="end" font-family="Helvetica">${s}</text>`;
+      sv+=`<rect x="180" y="${y}" width="${wA}" height="11" fill="#b9c2cc"/><rect x="180" y="${y+12}" width="${wB}" height="11" fill="#5b3fa6"/>`;
+      sv+=`<text x="${186+Math.max(wA,wB)}" y="${y+18}" font-size="11" font-family="Helvetica">${(100*(a[s]||0)).toFixed(1)}% → ${(100*c2[s]).toFixed(1)}%</text>`; });
+    $("sectorChart").innerHTML=sv+`</svg><div class="legend"><span><i style="background:#b9c2cc"></i>Before</span><span><i style="background:#5b3fa6"></i>After adding KOD</span></div>`;
+  }
+  $("wSlider").oninput=e=>{ $("wLab").textContent=e.target.value+"%"; impact(e.target.value/100); };
+  impact(0.04);
+  renderTest({CROX:S.CROX.beta,KOD:S.KOD.beta});
+}
+run();
+</script>
+</body>
+</html>
